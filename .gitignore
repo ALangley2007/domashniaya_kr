@@ -1,0 +1,46 @@
+# Build, test, profiling and temporary output.
+/bin/
+/dist/
+/build/
+/config26
+/dz
+*.exe
+*.test
+*.out
+*.prof
+*.coverprofile
+/coverage*
+*.tmp
+
+# Archives and local binary reference materials.
+*.zip
+*.tar
+*.tar.*
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Editor, OS and Python service files.
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*~
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local Go caches, if configured inside the checkout.
+.cache/
+.gocache/
+.gomodcache/
